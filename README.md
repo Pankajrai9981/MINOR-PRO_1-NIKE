@@ -1,16 +1,23 @@
-# React + Vite
+# Shoe Store Project 👟
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+<img width="960" height="404" alt="Screenshot 2025-09-29 162435" src="https://github.com/user-attachments/assets/37356659-b3e0-492f-a66c-d84aa2bb6aec" />
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 📌 Project Overview
+This is a simple shoe store web project created to practice **HTML, CSS, and JavaScript** concepts.  
+The project highlights clean design, responsive layout, and basic interactivity.
 
-## React Compiler
+## ✨ Features
+- Responsive design for all screen sizes  
+- Hero section with the heading **"YOUR FEET DESERVE THE BEST"**  
+- Product showcase section  
+- Call-to-action buttons (Shop Now, Explore More)  
+- Simple styling with CSS (including shadows, bold text, etc.)
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Technologies Used
+- **HTML5**  
+- **CSS3** (Flexbox, Box-shadow, Border-box, etc.)  
+- **JavaScript** (basic interactivity)
+- **REACT JS**
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
