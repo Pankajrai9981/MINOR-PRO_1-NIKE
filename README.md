@@ -20,4 +20,3 @@ The project highlights clean design, responsive layout, and basic interactivity.
 - **JavaScript** (basic interactivity)
 - **REACT JS**
 
-## 📂 Project Structure
